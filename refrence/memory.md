@@ -32,3 +32,10 @@
 
 ## Next action
 - Confirm whether Dying Light 1 is installed and identify its distribution/build (for example Steam and game version). Then inventory the relevant game files and select the correct analysis path.
+
+## Confirmed installation details (2026-12-13)
+- User confirms the target game is the Steam version: **Dying Light: Definitive 10th Anniversary Edition**.
+- Steam package is a bundle of the Dying Light base app and DLC, not a separate standalone game executable. SteamDB identifies the package's Windows content depot as app 239140's Windows 64-bit content; the normal Windows launch executable is `DyingLightGame.exe`. This should still be verified against the user's installed files.
+- Steam lists the Developer Tools as a separate Windows tool (App ID 350570). PCGamingWiki notes modding tools/custom maps are available on Steam.
+- Do not assume DLL offsets or mod compatibility from other editions/builds; record the actual installed executable and DLL versions/hashes before reverse engineering.
+- Sources checked: Steam store package listing, SteamDB package/depot and launch configuration, PCGamingWiki Dying Light page, SteamDB Developer Tools listing.
