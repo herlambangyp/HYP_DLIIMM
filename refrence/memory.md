@@ -39,3 +39,17 @@
 - Steam lists the Developer Tools as a separate Windows tool (App ID 350570). PCGamingWiki notes modding tools/custom maps are available on Steam.
 - Do not assume DLL offsets or mod compatibility from other editions/builds; record the actual installed executable and DLL versions/hashes before reverse engineering.
 - Sources checked: Steam store package listing, SteamDB package/depot and launch configuration, PCGamingWiki Dying Light page, SteamDB Developer Tools listing.
+
+
+## Game files uploaded for analysis (2026-12-13)
+- User successfully pushed the initial game reference files to `refrence/` on branch `main`.
+- Confirmed repository entries:
+  - `refrence/DyingLightGame.exe` — 1,255,560 bytes.
+  - `refrence/engine_x64_rwdi.dll` — 11,396,160 bytes.
+  - `refrence/gamedll_x64_rwdi.dll` — 31,792,192 bytes.
+  - `refrence/DyingLight_structure.txt` — 39,113 bytes.
+  - Existing `refrence/memory.md`.
+- The uploaded structure listing shows the main game root contains `DyingLightGame.exe`, `engine_x64_rwdi.dll`, `gamedll_x64_rwdi.dll`, `filesystem_x64_rwdi.dll`, and `rd3d11_x64_rwdi.dll`, among other runtime DLLs.
+- It also shows a separate `DevTools` directory containing `DyingLightPlayer.exe`, engine/game DLLs, and unpacked `DW\Data` script/resource files; the game content is organized under `DW` and multiple `DW_DLC*` directories with `.pak` archives and extracted resource listings.
+- Important limitation: `DyingLight_structure.txt` is a directory listing, not the promised metadata/hash report. No file version, product version, SHA-256, PE timestamp, or image architecture has yet been confirmed from this text.
+- Next analysis step: inspect the uploaded executable and DLL binaries directly (starting with PE metadata and exports/imports), then identify candidate spawn-related symbols/strings in `gamedll_x64_rwdi.dll`. Do not treat directory names or script filenames as proof of a runtime spawn API.
