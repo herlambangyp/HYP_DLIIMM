@@ -42,13 +42,13 @@
 
 
 ## Game files uploaded for analysis (2026-12-13)
-- User successfully pushed the initial game reference files to `refrence/` on branch `main`.
+- User successfully pushed the initial game reference files to `reference/` on branch `main`.
 - Confirmed repository entries:
-  - `refrence/DyingLightGame.exe` — 1,255,560 bytes.
-  - `refrence/engine_x64_rwdi.dll` — 11,396,160 bytes.
-  - `refrence/gamedll_x64_rwdi.dll` — 31,792,192 bytes.
-  - `refrence/DyingLight_structure.txt` — 39,113 bytes.
-  - Existing `refrence/memory.md`.
+  - `reference/DyingLightGame.exe` — 1,255,560 bytes.
+  - `reference/engine_x64_rwdi.dll` — 11,396,160 bytes.
+  - `reference/gamedll_x64_rwdi.dll` — 31,792,192 bytes.
+  - `reference/DyingLight_structure.txt` — 39,113 bytes.
+  - Existing `reference/memory.md`.
 - The uploaded structure listing shows the main game root contains `DyingLightGame.exe`, `engine_x64_rwdi.dll`, `gamedll_x64_rwdi.dll`, `filesystem_x64_rwdi.dll`, and `rd3d11_x64_rwdi.dll`, among other runtime DLLs.
 - It also shows a separate `DevTools` directory containing `DyingLightPlayer.exe`, engine/game DLLs, and unpacked `DW\Data` script/resource files; the game content is organized under `DW` and multiple `DW_DLC*` directories with `.pak` archives and extracted resource listings.
 - Important limitation: `DyingLight_structure.txt` is a directory listing, not the promised metadata/hash report. No file version, product version, SHA-256, PE timestamp, or image architecture has yet been confirmed from this text.
@@ -79,3 +79,8 @@
 - Not yet confirmed: whether calling `IGSObject::CreateObject` directly with a particular AI RTTI class creates a functional zombie/NPC; the correct class/preset, initialization sequence, transform/level registration, spawn manager requirements, and multiplayer safety remain unknown.
 - No Ghidra function-body analysis or cross-reference tracing has yet been completed. Do not use the above engine VAs as hardcoded addresses across builds; they are only valid for the exact uploaded engine binary.
 - Next step: import `gamedll_x64_rwdi.dll` and `engine_x64_rwdi.dll` into Ghidra and trace references/callers around the spawn-related RTTI/script symbols and `IGSObject::CreateObject`. Generate a report before designing any C++ hook/call.
+
+
+## Repository housekeeping (2026-12-13)
+- Renamed the misspelled reference-data directory from `refrence/` to `reference/` without changing the binary or structure-listing file contents.
+- Updated all directory-path references in this memory file to use `reference/`.
