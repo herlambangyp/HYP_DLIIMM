@@ -1,0 +1,1270 @@
+Folder PATH listing
+Volume serial number is F4FA-9F65
+C:.
+|   bink2w64.dll
+|   DyingLightGame.exe
+|   engine_x64_rwdi.dll
+|   EOSSDK-Win64-Shipping.dll
+|   filesystem_x64_rwdi.dll
+|   fmodex64.dll
+|   fmod_event64.dll
+|   fmod_event_net64.dll
+|   gamedll_x64_rwdi.dll
+|   GFSDK_NVDOF_LIB.win64.dll
+|   GFSDK_ShadowLib_DX11.win64.dll
+|   GFSDK_SSAO.win64.dll
+|   imagelib_x64_rwdi.dll
+|   jsoncpp_vs2017_x64_rwdi.dll
+|   libcurl64.dll
+|   libpad.dll
+|   libpadfilter.dll
+|   libScePad_x64.dll
+|   lp_camera_cfg.txt
+|   memdump_x64_rwdi.dll
+|   ogg_vs2017_x64_rwdi.dll
+|   rd3d11_x64_rwdi.dll
+|   SDL2.dll
+|   steam_api64.dll
+|   Tobii.EyeX.Client.dll
+|   vorbisfile_vs2017_x64_rwdi.dll
+|   vorbis_vs2017_x64_rwdi.dll
+|   xaudio2_9redist.dll
+|   
++---DevTools
+|   |   bink2w64.dll
+|   |   DyingLightPlayer.exe
+|   |   engine_x64_rwdi.dll
+|   |   filesystem_x64_rwdi.dll
+|   |   fmodex64.dll
+|   |   fmod_event64.dll
+|   |   fmod_event_net64.dll
+|   |   gamedll_x64_rwdi.dll
+|   |   GFSDK_NVDOF_LIB.win64.dll
+|   |   GFSDK_ShadowLib_DX11.win64.dll
+|   |   GFSDK_SSAO.win64.dll
+|   |   imagelib_x64_rwdi.dll
+|   |   jsoncpp_vs2010_x64_rwdi.dll
+|   |   libcurl64.dll
+|   |   libpad.dll
+|   |   libpadfilter.dll
+|   |   libScePad_x64.dll
+|   |   memdump_x64_rwdi.dll
+|   |   ogg_vs2010_x64_rwdi.dll
+|   |   rd3d11_x64_rwdi.dll
+|   |   ropengl_x64_rwdi.dll
+|   |   SDL2.dll
+|   |   steam_api64.dll
+|   |   Tobii.EyeX.Client.dll
+|   |   vorbisfile_vs2010_x64_rwdi.dll
+|   |   vorbis_vs2010_x64_rwdi.dll
+|   |   
+|   \---DW
+|       +---Data
+|       |   |   campaigns.scr
+|       |   |   campaign_custom.scr
+|       |   |   Characters.scr
+|       |   |   frame_script.scr
+|       |   |   global_dx11.mp
+|       |   |   hellraid_PC.rpack
+|       |   |   musicpresets.scr
+|       |   |   stadium_PC.rpack
+|       |   |   wasteland_final_PC.rpack
+|       |   |   wasteland_PC.rpack
+|       |   |   workshop_info.scr
+|       |   |   workshop_PC.rpack
+|       |   |   
+|       |   +---Foliage
+|       |   |       bottle_trash_a.msh
+|       |   |       bottle_trash_b.msh
+|       |   |       bottle_trash_c.msh
+|       |   |       bottle_trash_d.msh
+|       |   |       cigarette_a_tech.msh
+|       |   |       foliage_dressa.msh
+|       |   |       foliage_dressb.msh
+|       |   |       foliage_grass_a.msh
+|       |   |       foliage_paper_a.msh
+|       |   |       foliage_paper_b.msh
+|       |   |       foliage_paper_c.msh
+|       |   |       foliage_paper_d.msh
+|       |   |       foliage_plant_a.msh
+|       |   |       foliage_plant_b.msh
+|       |   |       foliage_shortsb.msh
+|       |   |       foliage_towel_a.msh
+|       |   |       foliage_towel_b.msh
+|       |   |       foliage_towel_c.msh
+|       |   |       foliage_towel_d.msh
+|       |   |       foliage_trash_a.msh
+|       |   |       foliage_trash_algae_red.msh
+|       |   |       foliage_trash_b.msh
+|       |   |       foliage_trash_bottle_a.msh
+|       |   |       foliage_trash_bottle_b.msh
+|       |   |       foliage_trash_bottle_c.msh
+|       |   |       foliage_trash_c.msh
+|       |   |       foliage_trash_can_a.msh
+|       |   |       foliage_trash_can_b.msh
+|       |   |       foliage_trash_cigarete_a.msh
+|       |   |       foliage_trash_cigarete_b.msh
+|       |   |       foliage_trash_d.msh
+|       |   |       foliage_trash_e.msh
+|       |   |       foliage_trash_f.msh
+|       |   |       foliage_trash_juicebox_a.msh
+|       |   |       foliage_trash_juicebox_b.msh
+|       |   |       foliage_trash_palmleav.msh
+|       |   |       foliage_trash_shell_a.msh
+|       |   |       foliage_trash_shell_b.msh
+|       |   |       foliage_trash_shell_c.msh
+|       |   |       foliage_trash_stick_a.msh
+|       |   |       foliage_trash_stick_b.msh
+|       |   |       foliage_trash_stick_c.msh
+|       |   |       foliage_trash_stone_a.msh
+|       |   |       foliage_trash_stone_b.msh
+|       |   |       foliage_trash_stone_c.msh
+|       |   |       foliage_trash_stone_d.msh
+|       |   |       foliage_trash_stone_e.msh
+|       |   |       foliage_trash_stone_f.msh
+|       |   |       foliage_trash_swood_a.msh
+|       |   |       foliage_trash_swood_b.msh
+|       |   |       foliage_trash_swood_c.msh
+|       |   |       foliage_tshirtc.msh
+|       |   |       forest_foliage_plant_h.msh
+|       |   |       forest_foliage_plant_i.msh
+|       |   |       grass_a.msh
+|       |   |       grass_wall_line_a.msh
+|       |   |       particles_1.msh
+|       |   |       particles_1024.msh
+|       |   |       particles_1024_t4.msh
+|       |   |       particles_1024_t8.msh
+|       |   |       particles_128.msh
+|       |   |       particles_128_50.msh
+|       |   |       particles_128_50_t4.msh
+|       |   |       particles_128_50_t8.msh
+|       |   |       particles_128_t4.msh
+|       |   |       particles_128_t8.msh
+|       |   |       particles_16.msh
+|       |   |       particles_16_t4.msh
+|       |   |       particles_16_t8.msh
+|       |   |       particles_1_t4.msh
+|       |   |       particles_1_t8.msh
+|       |   |       particles_2.msh
+|       |   |       particles_2048.msh
+|       |   |       particles_2048_t4.msh
+|       |   |       particles_2048_t8.msh
+|       |   |       particles_256.msh
+|       |   |       particles_256_t4.msh
+|       |   |       particles_256_t8.msh
+|       |   |       particles_2_t4.msh
+|       |   |       particles_2_t8.msh
+|       |   |       particles_32.msh
+|       |   |       particles_32_25.msh
+|       |   |       particles_32_25_t4.msh
+|       |   |       particles_32_25_t8.msh
+|       |   |       particles_32_t4.msh
+|       |   |       particles_32_t8.msh
+|       |   |       particles_4.msh
+|       |   |       particles_4096.msh
+|       |   |       particles_4_t4.msh
+|       |   |       particles_4_t8.msh
+|       |   |       particles_512.msh
+|       |   |       particles_512_t4.msh
+|       |   |       particles_512_t8.msh
+|       |   |       particles_64.msh
+|       |   |       particles_64_t4.msh
+|       |   |       particles_64_t8.msh
+|       |   |       particles_8.msh
+|       |   |       particles_8192.msh
+|       |   |       particles_8_12.msh
+|       |   |       particles_8_12_t4.msh
+|       |   |       particles_8_12_t8.msh
+|       |   |       particles_8_t4.msh
+|       |   |       particles_8_t8.msh
+|       |   |       plant_a_b.msh
+|       |   |       plant_b_a.msh
+|       |   |       plant_b_b.msh
+|       |   |       shells_decal_a.msh
+|       |   |       tiny_obj_rock_a.msh
+|       |   |       tiny_obj_rock_b.msh
+|       |   |       tiny_obj_rock_c.msh
+|       |   |       tiny_obj_rock_d.msh
+|       |   |       tiny_obj_rock_e.msh
+|       |   |       tiny_obj_rock_f.msh
+|       |   |       tiny_obj_wood_a.msh
+|       |   |       tiny_obj_wood_b.msh
+|       |   |       tiny_obj_wood_c.msh
+|       |   |       tiny_obj_wood_d.msh
+|       |   |       tiny_obj_wood_e.msh
+|       |   |       tiny_obj_wood_f.msh
+|       |   |       tiny_obj_wood_g.msh
+|       |   |       tiny_obj_wood_h.msh
+|       |   |       to_carton_box_a.msh
+|       |   |       to_carton_box_b.msh
+|       |   |       to_carton_box_c.msh
+|       |   |       to_cigarette_a.msh
+|       |   |       to_cigarette_b.msh
+|       |   |       to_plastic_bags_a.msh
+|       |   |       to_plastic_bags_b.msh
+|       |   |       to_plastic_bags_c.msh
+|       |   |       water_vegetation_1a_l1.msh
+|       |   |       water_vegetation_2e_l1.msh
+|       |   |       water_vegetation_3b_l1.msh
+|       |   |       water_vegetation_3e_l1.msh
+|       |   |       water_vegetation_a.msh
+|       |   |       water_vegetation_a_lod.msh
+|       |   |       water_vegetation_b.msh
+|       |   |       water_vegetation_b_lod.msh
+|       |   |       water_vegetation_c.msh
+|       |   |       water_vegetation_c_lod.msh
+|       |   |       water_vegetation_d.msh
+|       |   |       water_vegetation_d_lod.msh
+|       |   |       wl_cereal_a1.msh
+|       |   |       wl_cereal_a2.msh
+|       |   |       wl_cereal_a3.msh
+|       |   |       wl_cereal_b1.msh
+|       |   |       wl_cereal_b2.msh
+|       |   |       wl_cereal_b3.msh
+|       |   |       wl_cereal_c1.msh
+|       |   |       wl_cereal_c2.msh
+|       |   |       wl_cereal_c3.msh
+|       |   |       wl_grass_a.msh
+|       |   |       wl_grass_b.msh
+|       |   |       wl_grass_c.msh
+|       |   |       
+|       |   +---Menu
+|       |   |   \---Scr
+|       |   |           MenuMain_PC_workshop.xui
+|       |   |           MenuSteamWorkshop.xui
+|       |   |           
+|       |   +---Presets
+|       |   |       FXEmitter.pre
+|       |   |       PhysicalSwitchDI.pre
+|       |   |       SoundEmitterSimple.pre
+|       |   |       
+|       |   \---Scripts
+|       |       \---Audio
+|       |               audiodata.scr
+|       |               
+|       +---DataBr
+|       |   \---Data
+|       |           texts_steam.scr
+|       |           
+|       +---DataDe
+|       |   \---Data
+|       |           texts_steam.scr
+|       |           
+|       +---DataEl
+|       |   \---Data
+|       |           texts_steam.scr
+|       |           
+|       +---DataEn
+|       |   \---Data
+|       |           texts_steam.scr
+|       |           
+|       +---DataEs
+|       |   \---Data
+|       |           texts_steam.scr
+|       |           
+|       +---DataFr
+|       |   \---Data
+|       |           texts_steam.scr
+|       |           
+|       +---DataIt
+|       |   \---Data
+|       |           texts_steam.scr
+|       |           
+|       +---DataJp
+|       |   \---Data
+|       |           texts_steam.scr
+|       |           
+|       +---DataNl
+|       |   \---Data
+|       |           texts_steam.scr
+|       |           
+|       +---DataPl
+|       |   \---Data
+|       |           texts_steam.scr
+|       |           
+|       \---DataRu
+|           \---Data
+|                   texts_steam.scr
+|                   
++---DW
+|   |   Data0.pak
+|   |   Data1.pak
+|   |   Data2.pak
+|   |   Data3.pak
+|   |   DataBr.pak
+|   |   DataCn.pak
+|   |   DataCs.pak
+|   |   DataDe.pak
+|   |   DataEl.pak
+|   |   DataEn.pak
+|   |   DataEs.pak
+|   |   DataFr.pak
+|   |   DataIt.pak
+|   |   DataJp.pak
+|   |   DataKo.pak
+|   |   DataNl.pak
+|   |   DataPl.pak
+|   |   DataRu.pak
+|   |   DataTh.pak
+|   |   DataTr.pak
+|   |   DataTw.pak
+|   |   SpeechBr.pak
+|   |   SpeechDe.pak
+|   |   SpeechEl.pak
+|   |   SpeechEn.pak
+|   |   SpeechEs.pak
+|   |   SpeechFr.pak
+|   |   SpeechIt.pak
+|   |   SpeechPl.pak
+|   |   
+|   +---Data
+|   |   |   all_in_maps_1.csb
+|   |   |   all_in_maps_2.csb
+|   |   |   all_in_maps_3.csb
+|   |   |   all_in_maps_persistant.csb
+|   |   |   common_anims_PC.rpack
+|   |   |   common_cod_1_PC.rpack
+|   |   |   common_cod_2_PC.rpack
+|   |   |   common_meshes_PC.rpack
+|   |   |   common_textures_0_pc.rpack
+|   |   |   common_textures_1_pc.rpack
+|   |   |   common_textures_2_pc.rpack
+|   |   |   engine_PC.rpack
+|   |   |   forever_foundation_PC.rpack
+|   |   |   menu.csb
+|   |   |   menu_common_PC.rpack
+|   |   |   menu_ingame_gameplay_PC.rpack
+|   |   |   menu_ingame_net_PC.rpack
+|   |   |   menu_lvl_new_PC.rpack
+|   |   |   menu_main_PC.rpack
+|   |   |   menu_shop_items_PC.rpack
+|   |   |   music_1.csb
+|   |   |   music_2.csb
+|   |   |   music_3.csb
+|   |   |   old_town_interior_a_PC.rpack
+|   |   |   old_town_int_hotel_PC.rpack
+|   |   |   old_town_outposts_museum_PC.rpack
+|   |   |   old_town_outposts_PC.rpack
+|   |   |   old_town_outposts_radio_PC.rpack
+|   |   |   old_town_PC.rpack
+|   |   |   old_town_townhall_PC.rpack
+|   |   |   optimized_dx11.mp
+|   |   |   ot_cl_apartments_PC.rpack
+|   |   |   ot_cl_hotel_PC.rpack
+|   |   |   ot_cl_parking_PC.rpack
+|   |   |   ot_cl_restaurant_PC.rpack
+|   |   |   sewers_saviors_PC.rpack
+|   |   |   slums_antenna_PC.rpack
+|   |   |   slums_cl_flats_PC.rpack
+|   |   |   slums_cl_hangar_PC.rpack
+|   |   |   slums_cl_market_PC.rpack
+|   |   |   slums_cl_parking_PC.rpack
+|   |   |   slums_cl_sidetrack_PC.rpack
+|   |   |   slums_cl_tunnel_PC.rpack
+|   |   |   slums_cs_PC.rpack
+|   |   |   slums_demolition_PC.rpack
+|   |   |   slums_interior_a_PC.rpack
+|   |   |   slums_interior_PC.rpack
+|   |   |   slums_int_projmayhem_PC.rpack
+|   |   |   slums_int_school_PC.rpack
+|   |   |   slums_int_warehouse_PC.rpack
+|   |   |   slums_PC.rpack
+|   |   |   static_load_PC.rpack
+|   |   |   weapons_PC.rpack
+|   |   |   
+|   |   +---Maps
+|   |   |   +---forever_foundation
+|   |   |   |       forever_foundation0.light
+|   |   |   |       
+|   |   |   +---menu_lvl_new
+|   |   |   |       menu_lvl_new0.light
+|   |   |   |       menu_lvl_new1.light
+|   |   |   |       menu_lvl_new2.light
+|   |   |   |       menu_lvl_new3.light
+|   |   |   |       menu_lvl_new4.light
+|   |   |   |       menu_lvl_new5.light
+|   |   |   |       
+|   |   |   +---old_town
+|   |   |   |       old_town0.light
+|   |   |   |       old_town1.light
+|   |   |   |       old_town2.light
+|   |   |   |       old_town3.light
+|   |   |   |       old_town4.light
+|   |   |   |       old_town5.light
+|   |   |   |       
+|   |   |   +---old_town_interior_a
+|   |   |   |       old_town_interior_a0.light
+|   |   |   |       
+|   |   |   +---old_town_int_hotel
+|   |   |   |       old_town_int_hotel0.light
+|   |   |   |       old_town_int_hotel1.light
+|   |   |   |       old_town_int_hotel2.light
+|   |   |   |       old_town_int_hotel3.light
+|   |   |   |       
+|   |   |   +---old_town_outposts
+|   |   |   |       old_town_outposts0.light
+|   |   |   |       
+|   |   |   +---old_town_outposts_museum
+|   |   |   |       old_town_outposts_museum0.light
+|   |   |   |       old_town_outposts_museum1.light
+|   |   |   |       old_town_outposts_museum2.light
+|   |   |   |       old_town_outposts_museum3.light
+|   |   |   |       
+|   |   |   +---old_town_outposts_radio
+|   |   |   |       old_town_outposts_radio0.light
+|   |   |   |       old_town_outposts_radio1.light
+|   |   |   |       old_town_outposts_radio2.light
+|   |   |   |       old_town_outposts_radio3.light
+|   |   |   |       
+|   |   |   +---old_town_townhall
+|   |   |   |       old_town_townhall0.light
+|   |   |   |       
+|   |   |   +---ot_cl_apartments
+|   |   |   |       ot_cl_apartments0.light
+|   |   |   |       
+|   |   |   +---ot_cl_hotel
+|   |   |   |       ot_cl_hotel0.light
+|   |   |   |       
+|   |   |   +---ot_cl_parking
+|   |   |   |       ot_cl_parking0.light
+|   |   |   |       
+|   |   |   +---ot_cl_restaurant
+|   |   |   |       ot_cl_restaurant0.light
+|   |   |   |       
+|   |   |   +---sewers_saviors
+|   |   |   |       sewers_saviors0.light
+|   |   |   |       
+|   |   |   +---slums
+|   |   |   |       slums0.light
+|   |   |   |       slums1.light
+|   |   |   |       slums2.light
+|   |   |   |       slums3.light
+|   |   |   |       
+|   |   |   +---slums_antenna
+|   |   |   |       slums_antenna0.light
+|   |   |   |       slums_antenna1.light
+|   |   |   |       slums_antenna2.light
+|   |   |   |       slums_antenna3.light
+|   |   |   |       
+|   |   |   +---slums_cl_flats
+|   |   |   |       slums_cl_flats0.light
+|   |   |   |       
+|   |   |   +---slums_cl_hangar
+|   |   |   |       slums_cl_hangar0.light
+|   |   |   |       
+|   |   |   +---slums_cl_market
+|   |   |   |       slums_cl_market0.light
+|   |   |   |       
+|   |   |   +---slums_cl_parking
+|   |   |   |       slums_cl_parking0.light
+|   |   |   |       
+|   |   |   +---slums_cl_sidetrack
+|   |   |   |       slums_cl_sidetrack0.light
+|   |   |   |       
+|   |   |   +---slums_cl_tunnel
+|   |   |   |       slums_cl_tunnel0.light
+|   |   |   |       
+|   |   |   +---slums_cs
+|   |   |   |       slums_cs0.light
+|   |   |   |       slums_cs1.light
+|   |   |   |       slums_cs2.light
+|   |   |   |       slums_cs3.light
+|   |   |   |       
+|   |   |   +---slums_demolition
+|   |   |   |       slums_demolition0.light
+|   |   |   |       slums_demolition1.light
+|   |   |   |       slums_demolition2.light
+|   |   |   |       slums_demolition3.light
+|   |   |   |       
+|   |   |   +---slums_interior
+|   |   |   |       slums_interior0.light
+|   |   |   |       
+|   |   |   +---slums_interior_a
+|   |   |   |       slums_interior_a0.light
+|   |   |   |       
+|   |   |   +---slums_int_projmayhem
+|   |   |   |       slums_int_projmayhem0.light
+|   |   |   |       
+|   |   |   +---slums_int_school
+|   |   |   |       slums_int_school0.light
+|   |   |   |       slums_int_school1.light
+|   |   |   |       slums_int_school2.light
+|   |   |   |       slums_int_school3.light
+|   |   |   |       
+|   |   |   \---slums_int_warehouse
+|   |   |           slums_int_warehouse0.light
+|   |   |           slums_int_warehouse1.light
+|   |   |           slums_int_warehouse2.light
+|   |   |           slums_int_warehouse3.light
+|   |   |           
+|   |   \---Menu
+|   |       \---Movies
+|   |           |   dltb_video.bik
+|   |           |   human_invasion.bik
+|   |           |   Intro_720p.bik
+|   |           |   nvidia_alienware.bik
+|   |           |   nvidia_alienware_lq.bik
+|   |           |   patch_mainmenu_video.bik
+|   |           |   silence_video.bik
+|   |           |   zombie_invasion.bik
+|   |           |   
+|   |           +---drops
+|   |           |       dl_drop_badlands.bik
+|   |           |       dl_drop_gunsilencer.bik
+|   |           |       dl_drop_hero.bik
+|   |           |       dl_drop_lethalinventions.bik
+|   |           |       dl_drop_reinforcements.bik
+|   |           |       
+|   |           +---RealFootage
+|   |           |       Intro.bik
+|   |           |       Intro_LQ.bik
+|   |           |       Landing.bik
+|   |           |       Landing_LQ.bik
+|   |           |       
+|   |           \---Skills
+|   |                   BlueprintsFirecrackers.bik
+|   |                   BlueprintsGrenades.bik
+|   |                   BlueprintsKnives.bik
+|   |                   CarAlarm.bik
+|   |                   CarElectricCage.bik
+|   |                   CarFlamethrower.bik
+|   |                   CarMineLauncher.bik
+|   |                   CarNitro1.bik
+|   |                   CarRammingBar1.bik
+|   |                   CarRemoteControl.bik
+|   |                   CarUVLights1.bik
+|   |                   CarUVLights2.bik
+|   |                   ChargeAttack.bik
+|   |                   DeathFromAbove.bik
+|   |                   Dodge.bik
+|   |                   DropKick.bik
+|   |                   FastBreak2.bik
+|   |                   FastBreak3.bik
+|   |                   Finisher.bik
+|   |                   GroundPound.bik
+|   |                   JumpOverZombie.bik
+|   |                   JumpOverZombie2.bik
+|   |                   LegBreaker.bik
+|   |                   Lookback.bik
+|   |                   Multithrow.bik
+|   |                   NageWaza.bik
+|   |                   NageWaza2.bik
+|   |                   runningprof1.bik
+|   |                   runningprof2.bik
+|   |                   SafeLanding.bik
+|   |                   SafeLanding2.bik
+|   |                   SilentKill.bik
+|   |                   Slide.bik
+|   |                   SpinAttack.bik
+|   |                   StatusCamouflage.bik
+|   |                   StatusCamouflage2.bik
+|   |                   StatusHook.bik
+|   |                   StatusShield.bik
+|   |                   StatusShieldCrafting.bik
+|   |                   StatusTraps1.bik
+|   |                   StatusTraps2.bik
+|   |                   Stomp.bik
+|   |                   StunAttacks.bik
+|   |                   Stunning.bik
+|   |                   Survival101.bik
+|   |                   Tackle.bik
+|   |                   Tackle2.bik
+|   |                   WallRun.bik
+|   |                   WeaponThrow.bik
+|   |                   
+|   +---DataCn
+|   |   \---Data
+|   |       |   menu_common_PC.rpack
+|   |       |   menu_ingame_gameplay_PC.rpack
+|   |       |   menu_ingame_net_PC.rpack
+|   |       |   menu_main_PC.rpack
+|   |       |   
+|   |       \---Maps
+|   |               common_texts_all.bin
+|   |               
+|   +---DataJp
+|   |   \---Data
+|   |       |   menu_common_PC.rpack
+|   |       |   menu_ingame_gameplay_PC.rpack
+|   |       |   menu_ingame_net_PC.rpack
+|   |       |   menu_main_PC.rpack
+|   |       |   
+|   |       \---Maps
+|   |               common_texts_all.bin
+|   |               
+|   +---DataKo
+|   |   \---Data
+|   |           menu_common_PC.rpack
+|   |           menu_ingame_gameplay_PC.rpack
+|   |           menu_ingame_net_PC.rpack
+|   |           menu_main_PC.rpack
+|   |           
+|   +---DataTh
+|   |   \---Data
+|   |       |   menu_common_PC.rpack
+|   |       |   menu_ingame_gameplay_PC.rpack
+|   |       |   menu_ingame_net_PC.rpack
+|   |       |   menu_main_PC.rpack
+|   |       |   
+|   |       \---Maps
+|   |               common_texts_all.bin
+|   |               
+|   +---DataTw
+|   |   \---Data
+|   |       |   menu_common_PC.rpack
+|   |       |   menu_ingame_gameplay_PC.rpack
+|   |       |   menu_ingame_net_PC.rpack
+|   |       |   menu_main_PC.rpack
+|   |       |   
+|   |       \---Maps
+|   |               common_texts_all.bin
+|   |               
+|   \---SpeechEn
+|       \---Data
+|               all_quests_local.csb
+|               all_quests_local.spb
+|               common_local_1.csb
+|               common_local_1.spb
+|               common_local_2.csb
+|               common_local_2.spb
+|               slums_interior_quests_local.csb
+|               slums_interior_quests_local.spb
+|               
++---DW_DLC1
+|   |   DataDLC1_0.pak
+|   |   DataDLC1_1.pak
+|   |   DataDLC1_2.pak
+|   |   
+|   +---Data
+|   |   |   DLC1_present.txt
+|   |   |   hunter_FPP_anims_PC.rpack
+|   |   |   menu_ingame_gameplay_btz_PC.rpack
+|   |   |   slums_btz_tutorial_PC.rpack
+|   |   |   
+|   |   +---Maps
+|   |   |   \---slums_btz_tutorial
+|   |   |           slums_btz_tutorial0.light
+|   |   |           slums_btz_tutorial1.light
+|   |   |           slums_btz_tutorial2.light
+|   |   |           slums_btz_tutorial3.light
+|   |   |           
+|   |   \---Menu
+|   |       \---Movies
+|   |               aerial_ground_pound.bik
+|   |               camo_spit.bik
+|   |               ground_pound_knock_back.bik
+|   |               ground_pound_movement.bik
+|   |               horde_summoner_spit.bik
+|   |               leapfrog.bik
+|   |               mutation_1.bik
+|   |               mutation_2.bik
+|   |               mutation_3.bik
+|   |               speed.bik
+|   |               spit_charging.bik
+|   |               spit_smash.bik
+|   |               tackle_knock_back.bik
+|   |               tendril_locomotion.bik
+|   |               toxic_spit.bik
+|   |               uv_block.bik
+|   |               uv_heal.bik
+|   |               uv_supressor_spit.bik
+|   |               zombie_tackle.bik
+|   |               
+|   +---DataBr
+|   |   \---Data
+|   |       \---Maps
+|   |               common_texts_all_DLC1.bin
+|   |               
+|   +---DataCn
+|   |   \---Data
+|   |       |   menu_ingame_gameplay_btz_PC.rpack
+|   |       |   
+|   |       \---Maps
+|   |               common_texts_all_DLC1.bin
+|   |               
+|   +---DataCs
+|   |   \---Data
+|   |       \---Maps
+|   |               common_texts_all_DLC1.bin
+|   |               
+|   +---DataDe
+|   |   \---Data
+|   |       \---Maps
+|   |               common_texts_all_DLC1.bin
+|   |               
+|   +---DataEl
+|   |   \---Data
+|   |       \---Maps
+|   |               common_texts_all_DLC1.bin
+|   |               
+|   +---DataEn
+|   |   \---Data
+|   |       \---Maps
+|   |               common_texts_all_DLC1.bin
+|   |               
+|   +---DataEs
+|   |   \---Data
+|   |       \---Maps
+|   |               common_texts_all_DLC1.bin
+|   |               
+|   +---DataFr
+|   |   \---Data
+|   |       \---Maps
+|   |               common_texts_all_DLC1.bin
+|   |               
+|   +---DataIt
+|   |   \---Data
+|   |       \---Maps
+|   |               common_texts_all_DLC1.bin
+|   |               
+|   +---DataJp
+|   |   \---Data
+|   |       |   menu_ingame_gameplay_btz_PC.rpack
+|   |       |   
+|   |       \---Maps
+|   |               common_texts_all_DLC1.bin
+|   |               
+|   +---DataKo
+|   |   \---Data
+|   |           menu_ingame_gameplay_btz_PC.rpack
+|   |           
+|   +---DataNl
+|   |   \---Data
+|   |       \---Maps
+|   |               common_texts_all_DLC1.bin
+|   |               
+|   +---DataPl
+|   |   \---Data
+|   |       \---Maps
+|   |               common_texts_all_DLC1.bin
+|   |               
+|   +---DataRu
+|   |   \---Data
+|   |       \---Maps
+|   |               common_texts_all_DLC1.bin
+|   |               
+|   +---DataTh
+|   |   \---Data
+|   |       |   menu_ingame_gameplay_btz_PC.rpack
+|   |       |   
+|   |       \---Maps
+|   |               common_texts_all_DLC1.bin
+|   |               
+|   +---DataTr
+|   |   \---Data
+|   |       \---Maps
+|   |               common_texts_all_DLC1.bin
+|   |               
+|   \---DataTw
+|       \---Data
+|           |   menu_ingame_gameplay_btz_PC.rpack
+|           |   
+|           \---Maps
+|                   common_texts_all_DLC1.bin
+|                   
++---DW_DLC16
+|   |   DataDLC16_0.pak
+|   |   DataDLC16_1.pak
+|   |   DataDLC16_2.pak
+|   |   
+|   +---Data
+|   |   |   all_in_maps_dlc16.csb
+|   |   |   DLC16_present.txt
+|   |   |   music_dlc16.csb
+|   |   |   stadium_PC.rpack
+|   |   |   
+|   |   \---Maps
+|   |       \---stadium
+|   |               stadium0.light
+|   |               stadium1.light
+|   |               stadium2.light
+|   |               stadium3.light
+|   |               
+|   +---DataBr
+|   |   \---Data
+|   |       \---Maps
+|   |               common_texts_all_DLC16.bin
+|   |               stadium_texts_all.bin
+|   |               
+|   +---DataCn
+|   |   \---Data
+|   |       \---Maps
+|   |               common_texts_all_DLC16.bin
+|   |               stadium_texts_all.bin
+|   |               
+|   +---DataCs
+|   |   \---Data
+|   |       \---Maps
+|   |               common_texts_all_DLC16.bin
+|   |               stadium_texts_all.bin
+|   |               
+|   +---DataDe
+|   |   \---Data
+|   |       \---Maps
+|   |               common_texts_all_DLC16.bin
+|   |               stadium_texts_all.bin
+|   |               
+|   +---DataEl
+|   |   \---Data
+|   |       \---Maps
+|   |               common_texts_all_DLC16.bin
+|   |               stadium_texts_all.bin
+|   |               
+|   +---DataEn
+|   |   \---Data
+|   |       \---Maps
+|   |               common_texts_all_DLC16.bin
+|   |               stadium_texts_all.bin
+|   |               
+|   +---DataEs
+|   |   \---Data
+|   |       \---Maps
+|   |               common_texts_all_DLC16.bin
+|   |               stadium_texts_all.bin
+|   |               
+|   +---DataFr
+|   |   \---Data
+|   |       \---Maps
+|   |               common_texts_all_DLC16.bin
+|   |               stadium_texts_all.bin
+|   |               
+|   +---DataIt
+|   |   \---Data
+|   |       \---Maps
+|   |               common_texts_all_DLC16.bin
+|   |               stadium_texts_all.bin
+|   |               
+|   +---DataJP
+|   |   \---Data
+|   |       \---Maps
+|   |               common_texts_all_DLC16.bin
+|   |               stadium_texts_all.bin
+|   |               
+|   +---DataKo
+|   |   \---Data
+|   |       \---Maps
+|   |               common_texts_all_DLC16.bin
+|   |               stadium_texts_all.bin
+|   |               
+|   +---DataNl
+|   |   \---Data
+|   |       \---Maps
+|   |               common_texts_all_DLC16.bin
+|   |               stadium_texts_all.bin
+|   |               
+|   +---DataPl
+|   |   \---Data
+|   |       \---Maps
+|   |               common_texts_all_DLC16.bin
+|   |               stadium_texts_all.bin
+|   |               
+|   +---DataRu
+|   |   \---Data
+|   |       \---Maps
+|   |               common_texts_all_DLC16.bin
+|   |               stadium_texts_all.bin
+|   |               
+|   +---DataTh
+|   |   \---Data
+|   |       \---Maps
+|   |               common_texts_all_DLC16.bin
+|   |               stadium_texts_all.bin
+|   |               
+|   +---DataTr
+|   |   \---Data
+|   |       \---Maps
+|   |               common_texts_all_DLC16.bin
+|   |               stadium_texts_all.bin
+|   |               
+|   +---DataTw
+|   |   \---Data
+|   |       \---Maps
+|   |               common_texts_all_DLC16.bin
+|   |               stadium_texts_all.bin
+|   |               
+|   +---SpeechBr
+|   |   \---Data
+|   |           all_in_maps_local_dlc16.csb
+|   |           all_in_maps_local_dlc16.spb
+|   |           
+|   +---SpeechDe
+|   |   \---Data
+|   |           all_in_maps_local_dlc16.csb
+|   |           all_in_maps_local_dlc16.spb
+|   |           
+|   +---SpeechEl
+|   |   \---Data
+|   |           all_in_maps_local_dlc16.csb
+|   |           all_in_maps_local_dlc16.spb
+|   |           
+|   +---SpeechEn
+|   |   \---Data
+|   |           all_in_maps_local_dlc16.csb
+|   |           all_in_maps_local_dlc16.spb
+|   |           
+|   +---SpeechEs
+|   |   \---Data
+|   |           all_in_maps_local_dlc16.csb
+|   |           all_in_maps_local_dlc16.spb
+|   |           
+|   +---SpeechFr
+|   |   \---Data
+|   |           all_in_maps_local_dlc16.csb
+|   |           all_in_maps_local_dlc16.spb
+|   |           
+|   +---SpeechIt
+|   |   \---Data
+|   |           all_in_maps_local_dlc16.csb
+|   |           all_in_maps_local_dlc16.spb
+|   |           
+|   \---SpeechPl
+|       \---Data
+|               all_in_maps_local_dlc16.csb
+|               all_in_maps_local_dlc16.spb
+|               
++---DW_DLC17
+|   |   DataDLC17_0.pak
+|   |   DataDLC17_1.pak
+|   |   DataDLC17_2.pak
+|   |   
+|   +---Data
+|   |   |   music_dlc17.csb
+|   |   |   wasteland_final_PC.rpack
+|   |   |   wasteland_PC.rpack
+|   |   |   
+|   |   +---Maps
+|   |   |   +---wasteland
+|   |   |   |       wasteland0.light
+|   |   |   |       wasteland1.light
+|   |   |   |       wasteland2.light
+|   |   |   |       wasteland3.light
+|   |   |   |       wasteland4.light
+|   |   |   |       wasteland5.light
+|   |   |   |       
+|   |   |   \---wasteland_final
+|   |   |           wasteland_final0.light
+|   |   |           wasteland_final1.light
+|   |   |           wasteland_final2.light
+|   |   |           wasteland_final3.light
+|   |   |           wasteland_final4.light
+|   |   |           wasteland_final5.light
+|   |   |           
+|   |   \---Menu
+|   |       \---Movies
+|   |               Cin_Opening.bik
+|   |               cin_opening_LQ.bik
+|   |               cin_outro.bik
+|   |               cin_outro_LQ.bik
+|   |               wl_gc_demo_mv.bik
+|   |               
+|   +---DataBr
+|   |   \---Data
+|   |       \---Maps
+|   |               common_texts_all_DLC17.bin
+|   |               wasteland_final_texts_all.bin
+|   |               wasteland_texts_all.bin
+|   |               
+|   +---DataCn
+|   |   \---Data
+|   |       \---Maps
+|   |               common_texts_all_DLC17.bin
+|   |               wasteland_final_texts_all.bin
+|   |               wasteland_texts_all.bin
+|   |               
+|   +---DataCs
+|   |   \---Data
+|   |       \---Maps
+|   |               common_texts_all_DLC17.bin
+|   |               wasteland_final_texts_all.bin
+|   |               wasteland_texts_all.bin
+|   |               
+|   +---DataDe
+|   |   \---Data
+|   |       \---Maps
+|   |               common_texts_all_DLC17.bin
+|   |               wasteland_final_texts_all.bin
+|   |               wasteland_texts_all.bin
+|   |               
+|   +---DataEl
+|   |   \---Data
+|   |       \---Maps
+|   |               common_texts_all_DLC17.bin
+|   |               wasteland_final_texts_all.bin
+|   |               wasteland_texts_all.bin
+|   |               
+|   +---DataEn
+|   |   \---Data
+|   |       \---Maps
+|   |               common_texts_all_DLC17.bin
+|   |               wasteland_final_texts_all.bin
+|   |               wasteland_texts_all.bin
+|   |               
+|   +---DataEs
+|   |   \---Data
+|   |       \---Maps
+|   |               common_texts_all_DLC17.bin
+|   |               wasteland_final_texts_all.bin
+|   |               wasteland_texts_all.bin
+|   |               
+|   +---DataFr
+|   |   \---Data
+|   |       \---Maps
+|   |               common_texts_all_DLC17.bin
+|   |               wasteland_final_texts_all.bin
+|   |               wasteland_texts_all.bin
+|   |               
+|   +---DataIt
+|   |   \---Data
+|   |       \---Maps
+|   |               common_texts_all_DLC17.bin
+|   |               wasteland_final_texts_all.bin
+|   |               wasteland_texts_all.bin
+|   |               
+|   +---DataJp
+|   |   \---Data
+|   |       \---Maps
+|   |               common_texts_all_DLC17.bin
+|   |               wasteland_final_texts_all.bin
+|   |               wasteland_texts_all.bin
+|   |               
+|   +---DataKo
+|   |   \---Data
+|   |       \---Maps
+|   |               common_texts_all_DLC17.bin
+|   |               wasteland_final_texts_all.bin
+|   |               wasteland_texts_all.bin
+|   |               
+|   +---DataNl
+|   |   \---Data
+|   |       \---Maps
+|   |               common_texts_all_DLC17.bin
+|   |               wasteland_final_texts_all.bin
+|   |               wasteland_texts_all.bin
+|   |               
+|   +---DataPl
+|   |   \---Data
+|   |       \---Maps
+|   |               common_texts_all_DLC17.bin
+|   |               wasteland_final_texts_all.bin
+|   |               wasteland_texts_all.bin
+|   |               
+|   +---DataRu
+|   |   \---Data
+|   |       \---Maps
+|   |               common_texts_all_DLC17.bin
+|   |               wasteland_final_texts_all.bin
+|   |               wasteland_texts_all.bin
+|   |               
+|   +---DataTh
+|   |   \---Data
+|   |       \---Maps
+|   |               common_texts_all_DLC17.bin
+|   |               wasteland_final_texts_all.bin
+|   |               wasteland_texts_all.bin
+|   |               
+|   +---DataTr
+|   |   \---Data
+|   |       \---Maps
+|   |               common_texts_all_DLC17.bin
+|   |               wasteland_final_texts_all.bin
+|   |               wasteland_texts_all.bin
+|   |               
+|   +---DataTw
+|   |   \---Data
+|   |       \---Maps
+|   |               common_texts_all_DLC17.bin
+|   |               wasteland_final_texts_all.bin
+|   |               wasteland_texts_all.bin
+|   |               
+|   +---SpeechBr
+|   |   \---Data
+|   |           all_in_maps_local_dlc17.csb
+|   |           all_in_maps_local_dlc17.spb
+|   |           
+|   +---SpeechDe
+|   |   \---Data
+|   |           all_in_maps_local_dlc17.csb
+|   |           all_in_maps_local_dlc17.spb
+|   |           
+|   +---SpeechEl
+|   |   \---Data
+|   |           all_in_maps_local_dlc17.csb
+|   |           all_in_maps_local_dlc17.spb
+|   |           
+|   +---SpeechEn
+|   |   \---Data
+|   |           all_in_maps_local_dlc17.csb
+|   |           all_in_maps_local_dlc17.spb
+|   |           
+|   +---SpeechEs
+|   |   \---Data
+|   |           all_in_maps_local_dlc17.csb
+|   |           all_in_maps_local_dlc17.spb
+|   |           
+|   +---SpeechFr
+|   |   \---Data
+|   |           all_in_maps_local_dlc17.csb
+|   |           all_in_maps_local_dlc17.spb
+|   |           
+|   +---SpeechIt
+|   |   \---Data
+|   |           all_in_maps_local_dlc17.csb
+|   |           all_in_maps_local_dlc17.spb
+|   |           
+|   \---SpeechPl
+|       \---Data
+|               all_in_maps_local_dlc17.csb
+|               all_in_maps_local_dlc17.spb
+|               
++---DW_DLC19
+|   |   DataDLC19_0.pak
+|   |   DataDLC19_1.pak
+|   |   Data_dying_space.pak
+|   |   Data_horror.pak
+|   |   Data_ride.pak
+|   |   Data_teevee.pak
+|   |   Data_waterworld.pak
+|   |   
+|   \---Data
+|       |   dying_space_PC.rpack
+|       |   horror_PC.rpack
+|       |   menu_textures_DLC19_PC.rpack
+|       |   ride_PC.rpack
+|       |   teevee_PC.rpack
+|       |   waterworld_PC.rpack
+|       |   
+|       \---Maps
+|           +---dying_space
+|           |       dying_space0.light
+|           |       dying_space1.light
+|           |       dying_space2.light
+|           |       dying_space3.light
+|           |       
+|           +---horror
+|           |       horror0.light
+|           |       horror1.light
+|           |       horror2.light
+|           |       horror3.light
+|           |       
+|           +---ride
+|           |       ride0.light
+|           |       ride1.light
+|           |       ride2.light
+|           |       ride3.light
+|           |       
+|           +---teevee
+|           |       teevee0.light
+|           |       teevee1.light
+|           |       teevee2.light
+|           |       teevee3.light
+|           |       
+|           \---waterworld
+|                   waterworld0.light
+|                   waterworld1.light
+|                   waterworld2.light
+|                   waterworld3.light
+|                   
++---DW_DLC24
+|   |   DataDLC24_0.pak
+|   |   DataDLC24_1.pak
+|   |   Data_climb_down.pak
+|   |   Data_forest.pak
+|   |   Data_tunnel.pak
+|   |   
+|   \---Data
+|       |   climb_down_PC.rpack
+|       |   forest_PC.rpack
+|       |   menu_textures_DLC24_PC.rpack
+|       |   tunnel_PC.rpack
+|       |   
+|       \---Maps
+|           +---climb_down
+|           |       climb_down0.light
+|           |       climb_down1.light
+|           |       climb_down2.light
+|           |       climb_down3.light
+|           |       
+|           +---forest
+|           |       forest0.light
+|           |       forest1.light
+|           |       forest2.light
+|           |       forest3.light
+|           |       
+|           \---tunnel
+|                   tunnel0.light
+|                   tunnel1.light
+|                   tunnel2.light
+|                   tunnel3.light
+|                   
++---DW_DLC39
+|   |   DataDLC39_0.pak
+|   |   DataDLC39_2.pak
+|   |   
+|   \---Data
+|       |   DLC39_present.txt
+|       |   prison_PC.rpack
+|       |   
+|       \---Maps
+|           \---prison
+|                   prison0.light
+|                   prison1.light
+|                   prison2.light
+|                   prison3.light
+|                   
++---DW_DLC49
+|   |   DataDLC49_0.pak
+|   |   DataDLC49_2.pak
+|   |   
+|   +---Data
+|   |   |   all_in_maps_dlc49.csb
+|   |   |   DLC49_present.txt
+|   |   |   hellraid_PC.rpack
+|   |   |   music_dlc49.csb
+|   |   |   
+|   |   \---Maps
+|   |       \---hellraid
+|   |               hellraid0.light
+|   |               
+|   +---SpeechBr
+|   |   \---Data
+|   |           all_in_maps_local_dlc49.csb
+|   |           all_in_maps_local_dlc49.spb
+|   |           
+|   +---SpeechDe
+|   |   \---Data
+|   |           all_in_maps_local_dlc49.csb
+|   |           all_in_maps_local_dlc49.spb
+|   |           
+|   +---SpeechEl
+|   |   \---Data
+|   |           all_in_maps_local_dlc49.csb
+|   |           all_in_maps_local_dlc49.spb
+|   |           
+|   +---SpeechEn
+|   |   \---Data
+|   |           all_in_maps_local_dlc49.csb
+|   |           all_in_maps_local_dlc49.spb
+|   |           
+|   +---SpeechEs
+|   |   \---Data
+|   |           all_in_maps_local_dlc49.csb
+|   |           all_in_maps_local_dlc49.spb
+|   |           
+|   +---SpeechFr
+|   |   \---Data
+|   |           all_in_maps_local_dlc49.csb
+|   |           all_in_maps_local_dlc49.spb
+|   |           
+|   +---SpeechIt
+|   |   \---Data
+|   |           all_in_maps_local_dlc49.csb
+|   |           all_in_maps_local_dlc49.spb
+|   |           
+|   \---SpeechPl
+|       \---Data
+|               all_in_maps_local_dlc49.csb
+|               all_in_maps_local_dlc49.spb
+|               
+\---Third_Party_Licenses
+        LICENSE_OFL.txt
+        
