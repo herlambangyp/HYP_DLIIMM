@@ -53,3 +53,29 @@
 - It also shows a separate `DevTools` directory containing `DyingLightPlayer.exe`, engine/game DLLs, and unpacked `DW\Data` script/resource files; the game content is organized under `DW` and multiple `DW_DLC*` directories with `.pak` archives and extracted resource listings.
 - Important limitation: `DyingLight_structure.txt` is a directory listing, not the promised metadata/hash report. No file version, product version, SHA-256, PE timestamp, or image architecture has yet been confirmed from this text.
 - Next analysis step: inspect the uploaded executable and DLL binaries directly (starting with PE metadata and exports/imports), then identify candidate spawn-related symbols/strings in `gamedll_x64_rwdi.dll`. Do not treat directory names or script filenames as proof of a runtime spawn API.
+
+
+## Initial static binary inspection (2026-12-13)
+- Retrieved and parsed the uploaded PE binaries from GitHub (without modifying them).
+- Confirmed all three inspected files are PE32+ x64 (machine 0x8664):
+  - `gamedll_x64_rwdi.dll`: 32,322,064 bytes; image base 0x180000000; 7 sections; PE timestamp 2026-07-05 17:01:11 UTC.
+  - `engine_x64_rwdi.dll`: 11,586,096 bytes; image base 0x180000000; PE timestamp 2026-07-05 16:55:25 UTC.
+  - `DyingLightGame.exe`: 1,276,486 bytes; image base 0x140000000; PE timestamp 2026-07-05 17:02:47 UTC.
+- `gamedll_x64_rwdi.dll` imports substantial C++ API surface from `engine_x64_rwdi.dll`; it imports (among others) `IGSObject::CreateObject`, `IGSObject::CreateObjectWithID`, `IGSObject::ReplCreateObject`, `IGSObject::ReplCreateObjectGrouped`, `IGSObject::FindObjectByID`, and `IGSObject::FindObjectByNetPointer`.
+- Confirmed engine export addresses (preferred image base 0x180000000):
+  - `IGSObject::CreateObject(CRTTI const&, bool, string const*)`: RVA 0x253A30; VA 0x180253A30.
+  - `IGSObject::CreateObjectWithID(CRTTI const&, int, bool, string const*)`: RVA 0x253AF0; VA 0x180253AF0.
+  - `IGSObject::ReplCreateObject(CRTTI const&, unsigned int, unsigned int, bool, string const*)`: RVA 0x253B50; VA 0x180253B50.
+  - `IGSObject::FindObjectByID(int)`: RVA 0x251DF0; VA 0x180251DF0.
+  - `IGSObject::GetLevel()`: RVA 0x2521D0; VA 0x1802521D0.
+  - `IGSObject::GetNativeClass()`: RVA 0x24DE80; VA 0x18024DE80.
+- Strong spawn-related evidence in `gamedll_x64_rwdi.dll`:
+  - Script/action RTTI names: `ActionPlayerSpawnAI`, `ActionPlayerSpawn`, `ScriptLogicSpawnAI`.
+  - Encounter types: `Encounter::SpawnManager`, `Encounter::ConstSpawnManager`, `Encounter::SpawnPoint`.
+  - AI spawn system RTTI names: `AISpawnSystem::Manager`, `DynamicSpawner`, `SimpleAI`, `VirtualAI`, `SpawnerBase`, `AIBaseSpawnBox`, `AISpawnBox`, `AISpawnPoint`, `AISpawnBoxWaves`, and multiple specialized spawn box types.
+  - Relevant field/debug strings include `m_SpawnedEnemies`, `m_SpawnedNPCs`, `m_SpawnPoints`, `m_NpcSpawnPoint`, `SPAWN_PENDING`, `PREPARED_SPAWN`, `SPAWN_CHILD`, `FORCE_SPAWN`, and `FORCE_SPAWN_VIS_TEST`.
+  - Source-path strings embedded in the DLL include `...\\games\\deadisland\\game\\...`; this indicates shared/legacy Dead Island lineage in source naming, but is not proof the two games have identical layouts, APIs, offsets, or binary compatibility.
+- Confirmed fact: the engine exposes general runtime object creation APIs, and the game DLL imports them. This is a concrete lead for investigating NPC creation.
+- Not yet confirmed: whether calling `IGSObject::CreateObject` directly with a particular AI RTTI class creates a functional zombie/NPC; the correct class/preset, initialization sequence, transform/level registration, spawn manager requirements, and multiplayer safety remain unknown.
+- No Ghidra function-body analysis or cross-reference tracing has yet been completed. Do not use the above engine VAs as hardcoded addresses across builds; they are only valid for the exact uploaded engine binary.
+- Next step: import `gamedll_x64_rwdi.dll` and `engine_x64_rwdi.dll` into Ghidra and trace references/callers around the spawn-related RTTI/script symbols and `IGSObject::CreateObject`. Generate a report before designing any C++ hook/call.
